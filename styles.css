@@ -1,0 +1,109 @@
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f2f5;
+  color: #333;
+  
+}
+
+/* Header */
+header {
+  background-color: #4CAF50;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2em;
+}
+
+/* Intro Block */
+.intro {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  font-size: 1.2em;
+}
+
+/* Gallery Block */
+.gallery-section {
+  margin: 50px auto;
+  
+}
+
+.gallery-section h2 {
+  text-align: center;
+  color: #4CAF50;
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.gallery {
+  display: flex;    
+  align-items: center; /* markazga joylash */
+  justify-content: center;
+  position: relative;
+  right: -474px;
+  width: 1140px;
+  margin: 0 auto;
+}
+
+.gallery div {
+/* har bir rasm 80% kenglikda */
+  height: 150px;
+  border-radius: 10px;
+}
+
+/* Teachers Block */
+.teachers-section {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.teachers-section h2 {
+  color: #4CAF50;
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.teacher-list {
+  list-style: none;
+  padding: 0;
+  font-size: 1.1em;
+}
+
+.teacher-list li {
+  margin: 10px 0;
+  padding: 10px;
+  background-color: #eaf7ea;
+  border-radius: 8px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+  background-color: #4CAF50;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+  position: relative;
+  bottom: -900px;
+}
+.rasm {
+    position: relative;
+    bottom: -435px;
+    right: 964px;
+}
